@@ -1,0 +1,676 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>다인우드 · 사전 미팅·견적 요청서</title>
+
+  <meta name="description" content="다인우드 · 서울 중랑구 상봉동 491-1 · 20년+ 내장목공·실내인테리어. 현장 조건과 원하시는 공정을 미리 적어주시면 첫 미팅에서 정확한 견적과 자재를 제안해 드립니다." />
+  <meta name="theme-color" content="#9A7750" />
+  <meta name="format-detection" content="telephone=no" />
+  <link rel="canonical" href="https://babting0803-netizen.github.io/dainwood/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+
+  <!-- Open Graph (KakaoTalk / Facebook / band) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:site_name" content="다인우드 DAIN WOOD" />
+  <meta property="og:title" content="다인우드 · 사전 미팅·견적 요청서" />
+  <meta property="og:description" content="서울 중랑구 상봉동 491-1 · 20년+ 내장목공·실내인테리어. 3분이면 미팅 전 사전 체크리스트가 완성됩니다." />
+  <meta property="og:url" content="https://babting0803-netizen.github.io/dainwood/" />
+  <meta property="og:image" content="https://babting0803-netizen.github.io/dainwood/og-image.jpg" />
+  <meta property="og:image:secure_url" content="https://babting0803-netizen.github.io/dainwood/og-image.jpg" />
+  <meta property="og:image:type" content="image/jpeg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="다인우드 우드 아트월 거실 시공 사례" />
+
+  <!-- Twitter / X -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="다인우드 · 사전 미팅·견적 요청서" />
+  <meta name="twitter:description" content="서울 중랑구 상봉동 491-1 · 20년+ 내장목공·실내인테리어. 3분이면 미팅 전 사전 체크리스트가 완성됩니다." />
+  <meta name="twitter:image" content="https://babting0803-netizen.github.io/dainwood/og-image.jpg" />
+
+  <style>
+    :root {
+      --bg: #FFFFFF;
+      --surface: #F6F6F4;
+      --card: #FFFFFF;
+      --ink: #111111;
+      --muted: #666666;
+      --accent: #111111;
+      --accent-ink: #FFFFFF;
+      --wood: #9A7750;
+      --line: #E6E6E2;
+      --ok: #1B7A4B;
+      --err: #D93025;
+      --radius: 14px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0E0E0E;
+        --surface: #181817;
+        --card: #141414;
+        --ink: #F5F5F3;
+        --muted: #9E9E9A;
+        --accent: #F5F5F3;
+        --accent-ink: #111111;
+        --wood: #C8A47E;
+        --line: #282826;
+        --ok: #5FD195;
+      }
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      line-height: 1.5;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .wrap {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 14px 16px calc(48px + env(safe-area-inset-bottom));
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 6px 2px 14px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 16px;
+    }
+
+    .brand { display: flex; align-items: baseline; gap: 8px; }
+    .brand-ko { font-size: 19px; font-weight: 800; letter-spacing: -0.03em; }
+    .brand-en { font-family: "JetBrains Mono", monospace; font-size: 10.5px; letter-spacing: 0.14em; color: var(--wood); font-weight: 700; }
+
+    .topbar-cta {
+      padding: 7px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 12.5px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    /* Hero */
+    .hero {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #141414;
+      margin-bottom: 16px;
+    }
+
+    .hero-img { display: block; width: 100%; height: 240px; object-fit: cover; }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, rgba(0,0,0,0.08) 0%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0.85) 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px 18px;
+      color: #FFFFFF;
+    }
+
+    .hero-tag { font-size: 11px; font-weight: 600; color: rgba(255,255,255,0.85); margin-bottom: 4px; }
+    .hero h1 { font-size: 22px; line-height: 1.3; margin: 0 0 6px; font-weight: 800; letter-spacing: -0.03em; }
+    .hero p { margin: 0; font-size: 12.5px; color: rgba(255,255,255,0.85); }
+
+    /* Portfolio Strip */
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    @media (min-width: 600px) {
+      .gallery { grid-template-columns: repeat(4, 1fr); }
+    }
+
+    .work-card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .work-img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+    .work-cap { padding: 8px 9px; font-size: 11.5px; font-weight: 700; }
+    .work-sub { font-size: 10.5px; font-weight: 500; color: var(--muted); display: block; margin-top: 1px; }
+
+    /* Form Sections */
+    .form-section {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 18px 16px;
+      margin-bottom: 14px;
+    }
+
+    .sec-title {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin: 0 0 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .sec-title h2 { font-size: 16px; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
+    .sec-step { font-family: "JetBrains Mono", monospace; font-size: 11px; color: var(--wood); font-weight: 700; }
+
+    .q-block { margin-bottom: 15px; }
+    .q-block:last-child { margin-bottom: 0; }
+
+    .q-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 7px;
+    }
+
+    .q-hint { font-size: 11px; font-weight: 500; color: var(--muted); }
+
+    .chip-group { display: flex; flex-wrap: wrap; gap: 6px; }
+
+    .chip {
+      padding: 8px 11px;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .chip.active {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+    }
+
+    .input, .textarea, .select {
+      width: 100%;
+      padding: 11px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: inherit;
+      font-size: 13.5px;
+      outline: none;
+    }
+
+    .input:focus, .textarea:focus { border-color: var(--ink); }
+    .textarea { min-height: 82px; resize: vertical; }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+    }
+
+    @media (min-width: 480px) {
+      .grid-2 { grid-template-columns: 1fr 1fr; }
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 15px 18px;
+      border-radius: 12px;
+      border: 0;
+      background: var(--accent);
+      color: var(--accent-ink);
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    .form-msg { margin-top: 10px; font-size: 13px; font-weight: 600; min-height: 18px; }
+    .form-msg.err { color: var(--err); }
+    .form-msg.ok { color: var(--ok); }
+
+    .done-box {
+      display: none;
+      margin-top: 14px;
+      padding: 16px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+    .done-box.show { display: block; }
+    .done-box h3 { margin: 0 0 4px; font-size: 15px; }
+    .done-lead { margin: 0 0 10px; font-size: 12px; color: var(--muted); line-height: 1.6; }
+    .done-summary {
+      font-size: 12.5px;
+      white-space: pre-line;
+      user-select: text;
+      -webkit-user-select: text;
+      background: var(--card);
+      padding: 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      margin-bottom: 10px;
+    }
+
+    .done-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .done-actions .full { grid-column: 1 / -1; }
+    .btn-sub {
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 11px 12px; border-radius: 10px; background: var(--card);
+      border: 1px solid var(--line); font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit;
+      color: var(--ink);
+    }
+    .btn-main {
+      background: var(--accent); color: var(--accent-ink); border-color: var(--accent);
+      padding: 13px 12px; font-size: 14px;
+    }
+    .btn-main.copied { background: var(--ok); border-color: var(--ok); color: #FFFFFF; }
+    .btn-sms { background: var(--surface); }
+    .action-label {
+      grid-column: 1 / -1; font-size: 11px; font-weight: 700; color: var(--muted);
+      margin: 10px 0 0; padding-top: 2px;
+    }
+
+    .map-frame { width: 100%; height: 200px; border: 0; border-radius: 12px; display: block; margin-top: 10px; background: var(--surface); }
+    .map-link { display: inline-block; margin-top: 8px; font-size: 12.5px; font-weight: 700; }
+
+    .footer { text-align: center; font-size: 11.5px; color: var(--muted); padding-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+      <div class="brand">
+        <span class="brand-ko">다인우드</span>
+        <span class="brand-en">DAIN WOOD</span>
+      </div>
+      <a class="topbar-cta" href="tel:+821090729199">📞 대표 010-9072-9199</a>
+    </header>
+
+    <section class="hero">
+      <img class="hero-img" src="hero-wood.jpg" alt="다인우드 우드 아트월·간접조명 거실 시공 사례" width="1400" height="1120" />
+      <div class="hero-overlay">
+        <span class="hero-tag">서울 중랑구 상봉동 491-1 · 20년+ 내장목공·실내인테리어</span>
+        <h1>미팅 전 사전 체크리스트</h1>
+        <p>현장 조건과 원하시는 공정을 미리 적어주시면, 첫 미팅에서 훨씬 정확한 견적과 자재 제안을 드릴 수 있습니다.</p>
+      </div>
+    </section>
+
+    <div class="gallery">
+      <div class="work-card">
+        <img class="work-img" src="trend-living.jpg" alt="거실" width="1200" height="800" loading="lazy" />
+        <div class="work-cap">모던 거실<span class="work-sub">무몰딩 · 히든도어</span></div>
+      </div>
+      <div class="work-card">
+        <img class="work-img" src="trend-kitchen.jpg" alt="주방" width="1200" height="800" loading="lazy" />
+        <div class="work-cap">대면형 주방<span class="work-sub">매트 · 아일랜드</span></div>
+      </div>
+      <div class="work-card">
+        <img class="work-img" src="trend-commercial.jpg" alt="상가" width="1200" height="800" loading="lazy" />
+        <div class="work-cap">상가·카페<span class="work-sub">우드 루버 · 카운터</span></div>
+      </div>
+      <div class="work-card">
+        <img class="work-img" src="craft-detail.jpg" alt="목공" width="1000" height="1500" loading="lazy" />
+        <div class="work-cap">맞춤 목공<span class="work-sub">붙박이 · 월패널</span></div>
+      </div>
+    </div>
+
+    <form id="briefForm" novalidate>
+      <!-- STEP 1: 현장 기본 조건 -->
+      <section class="form-section">
+        <div class="sec-title">
+          <h2>1. 현장 기본 정보</h2>
+          <span class="sec-step">STEP 01</span>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>현장 주소 (동·아파트/건물명)</span><span class="q-hint">실측·양중 확인용</span></div>
+          <input class="input" id="siteAddr" type="text" placeholder="예: 중랑구 상봉동 ○○아파트 101동 / 상봉동 상가 1층" />
+        </div>
+
+        <div class="grid-2" style="margin-bottom:15px;">
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>공급/전용 평수</span></div>
+            <input class="input" id="pyeong" type="text" placeholder="예: 24평 / 전용 59㎡" />
+          </div>
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>방 · 욕실 수</span></div>
+            <input class="input" id="rooms" type="text" placeholder="예: 방 3개, 욕실 2개" />
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>현장 상태 (공실 / 엘리베이터)</span><span class="q-hint">공사 일정·자재 양중</span></div>
+          <div class="chip-group" data-name="vacancy" data-mode="single" style="margin-bottom:7px;">
+            <button type="button" class="chip active" data-val="공실(입주 전)">공실(입주 전)</button>
+            <button type="button" class="chip" data-val="거주 중 시공">거주 중 시공</button>
+            <button type="button" class="chip" data-val="상가 공실">상가 공실</button>
+            <button type="button" class="chip" data-val="운영 중 부분공사">운영 중 부분공사</button>
+          </div>
+          <div class="chip-group" data-name="elevator" data-mode="single">
+            <button type="button" class="chip active" data-val="엘리베이터 있음">엘리베이터 있음</button>
+            <button type="button" class="chip" data-val="엘리베이터 없음(계단)">엘리베이터 없음(계단)</button>
+            <button type="button" class="chip" data-val="1층">1층</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- STEP 2: 세부 공정 선택 -->
+      <section class="form-section">
+        <div class="sec-title">
+          <h2>2. 원하시는 세부 공정</h2>
+          <span class="sec-step">STEP 02 · 중복선택</span>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>목공 · 도어 · 수납</span></div>
+          <div class="chip-group" data-name="wood" data-mode="multi">
+            <button type="button" class="chip" data-val="무몰딩/마이너스몰딩">무몰딩/마이너스몰딩</button>
+            <button type="button" class="chip" data-val="문·문틀 교체(9mm/히든)">문·문틀 교체(9mm/히든)</button>
+            <button type="button" class="chip" data-val="현관 중문">현관 중문</button>
+            <button type="button" class="chip" data-val="우드 아트월/루버">우드 아트월/루버</button>
+            <button type="button" class="chip" data-val="맞춤 붙박이장/신발장">맞춤 붙박이장/신발장</button>
+            <button type="button" class="chip" data-val="발코니 확장 목공/단열">발코니 확장 목공/단열</button>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>벽 · 바닥 마감</span></div>
+          <div class="chip-group" data-name="finish" data-mode="multi">
+            <button type="button" class="chip" data-val="실크 도배">실크 도배</button>
+            <button type="button" class="chip" data-val="합지 도배">합지 도배</button>
+            <button type="button" class="chip" data-val="친환경 페인트">친환경 페인트</button>
+            <button type="button" class="chip" data-val="강마루/원목마루">강마루/원목마루</button>
+            <button type="button" class="chip" data-val="장판">장판</button>
+            <button type="button" class="chip" data-val="포세린 타일">포세린 타일</button>
+            <button type="button" class="chip" data-val="인테리어 필름">인테리어 필름</button>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>주방 · 욕실 · 샷시 · 전기</span></div>
+          <div class="chip-group" data-name="etc" data-mode="multi">
+            <button type="button" class="chip" data-val="씽크대/아일랜드 교체">씽크대/아일랜드 교체</button>
+            <button type="button" class="chip" data-val="욕실 전체 철거/방수">욕실 전체 철거/방수</button>
+            <button type="button" class="chip" data-val="욕실 덧방 시공">욕실 덧방 시공</button>
+            <button type="button" class="chip" data-val="샷시(창호) 교체">샷시(창호) 교체</button>
+            <button type="button" class="chip" data-val="매입등/간접조명/우물천장">매입등/간접조명/우물천장</button>
+            <button type="button" class="chip" data-val="상가 파사드/카운터">상가 파사드/카운터</button>
+          </div>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>구체적인 요청사항 / 원하는 분위기</span></div>
+          <textarea class="textarea" id="detailNote" placeholder="예: 화이트&오크 톤으로 깔끔하게 하고 싶고, 거실 TV 벽면은 우드 포인트 원합니다. 기존 샷시는 필름으로만 리폼하고 싶어요."></textarea>
+        </div>
+      </section>
+
+      <!-- STEP 3: 예산 및 일정 -->
+      <section class="form-section">
+        <div class="sec-title">
+          <h2>3. 예산 · 일정 · 연락처</h2>
+          <span class="sec-step">STEP 03</span>
+        </div>
+
+        <div class="q-block">
+          <div class="q-label"><span>예산 범위</span><span class="q-hint">선택 또는 직접 입력</span></div>
+          <div class="chip-group" data-name="budget" data-mode="single" style="margin-bottom:8px;">
+            <button type="button" class="chip" data-val="1,000만 원 미만">1,000만 미만</button>
+            <button type="button" class="chip" data-val="1,000~2,000만 원">1,000~2,000만</button>
+            <button type="button" class="chip active" data-val="2,000~3,500만 원">2,000~3,500만</button>
+            <button type="button" class="chip" data-val="3,500~5,000만 원">3,500~5,000만</button>
+            <button type="button" class="chip" data-val="5,000만 원 이상">5,000만 이상</button>
+          </div>
+          <input class="input" id="budgetExact" type="text" placeholder="정확한 가용 예산이 있다면 적어 주세요 (예: 최대 2,800만 원)" />
+        </div>
+
+        <div class="grid-2" style="margin-bottom:14px;">
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>희망 착공/입주일</span></div>
+            <input class="input" id="targetDate" type="text" placeholder="예: 1월 중순 착공 / 2월 초 입주" />
+          </div>
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>미팅 희망 시간</span></div>
+            <input class="input" id="meetingTime" type="text" placeholder="예: 평일 오후 / 토요일 오전" />
+          </div>
+        </div>
+
+        <div class="grid-2" style="margin-bottom:16px;">
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>성함</span></div>
+            <input class="input" id="clientName" type="text" placeholder="성함" autocomplete="name" />
+          </div>
+          <div class="q-block" style="margin-bottom:0;">
+            <div class="q-label"><span>연락처</span></div>
+            <input class="input" id="clientPhone" type="tel" placeholder="010-0000-0000" inputmode="tel" autocomplete="tel" />
+          </div>
+        </div>
+
+        <button type="submit" class="submit-btn">사전 미팅 · 무료 견적 신청하기</button>
+        <div class="form-msg" id="formMsg"></div>
+
+        <div class="done-box" id="doneBox">
+          <h3>사전 미팅 요청서가 정리되었습니다</h3>
+          <p class="done-lead">아래 요청서를 <b>복사</b>하거나 <b>문자로 바로 보내기</b>로 대표·실장에게 전달해 주세요. 확인 후 미팅 일정을 잡아 연락드립니다.</p>
+          <div class="done-summary" id="doneSummary"></div>
+          <div class="done-actions">
+            <button type="button" class="btn-sub btn-main full" id="copyBtn">📋 요청서 복사하기</button>
+            <div class="action-label">문자로 보내기</div>
+            <a class="btn-sub btn-sms" id="smsBoss" href="sms:+821090729199">💬 대표 010-9072-9199</a>
+            <a class="btn-sub btn-sms" id="smsMgr" href="sms:+821031141843">💬 실장 010-3114-1843</a>
+            <div class="action-label">전화로 바로 연결</div>
+            <a class="btn-sub" href="tel:+821090729199">📞 대표 010-9072-9199</a>
+            <a class="btn-sub" href="tel:+821031141843">📞 실장 010-3114-1843</a>
+            <button type="button" class="btn-sub full" id="resetBtn" style="margin-top:8px;">내용 수정하기</button>
+          </div>
+        </div>
+      </section>
+    </form>
+
+    <section class="form-section">
+      <div class="sec-title" style="margin-bottom:8px;">
+        <h2>오시는 길 · 다인우드</h2>
+        <span class="sec-step">상봉동 491-1</span>
+      </div>
+      <div style="font-size:13px;color:var(--muted);line-height:1.7;">
+        서울특별시 중랑구 상봉동 491-1<br />
+        대표 <a href="tel:+821090729199" style="color:var(--ink);font-weight:700;">010-9072-9199</a> · 실장 <a href="tel:+821031141843" style="color:var(--ink);font-weight:700;">010-3114-1843</a>
+      </div>
+      <iframe class="map-frame" src="https://maps.google.com/maps?q=37.603013,127.086366&amp;z=16&amp;hl=ko&amp;output=embed" title="다인우드 위치" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <a class="map-link" href="https://maps.google.com/?cid=1796168477180098259&amp;g_mp=Cidnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLlNlYXJjaFRleHQQAhgEIAA">Google 지도에서 크게 보기 →</a>
+    </section>
+
+    <footer class="footer">
+      <div>다인우드 · 서울특별시 중랑구 상봉동 491-1 · 대표 010-9072-9199 · 실장 010-3114-1843</div>
+    </footer>
+  </div>
+
+  <script>
+    const BOSS = '01090729199';
+    const MGR = '01031141843';
+
+    const singles = {
+      vacancy: '공실(입주 전)',
+      elevator: '엘리베이터 있음',
+      budget: '2,000~3,500만 원'
+    };
+    const multis = {
+      wood: new Set(),
+      finish: new Set(),
+      etc: new Set()
+    };
+
+    document.querySelectorAll('.chip-group').forEach(group => {
+      const name = group.dataset.name;
+      const mode = group.dataset.mode;
+
+      group.addEventListener('click', (e) => {
+        const btn = e.target.closest('.chip');
+        if (!btn) return;
+        const val = btn.dataset.val;
+
+        if (mode === 'single') {
+          singles[name] = val;
+          group.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === btn));
+        } else {
+          const set = multis[name];
+          if (set.has(val)) {
+            set.delete(val);
+            btn.classList.remove('active');
+          } else {
+            set.add(val);
+            btn.classList.add('active');
+          }
+        }
+      });
+    });
+
+    const form = document.getElementById('briefForm');
+    const formMsg = document.getElementById('formMsg');
+    const doneBox = document.getElementById('doneBox');
+    const doneSummary = document.getElementById('doneSummary');
+    const copyBtn = document.getElementById('copyBtn');
+    const smsBoss = document.getElementById('smsBoss');
+    const smsMgr = document.getElementById('smsMgr');
+
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) ||
+      (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+
+    function smsHref(phone, body) {
+      // iOS uses &body=, Android uses ?body=
+      const sep = isIOS ? '&' : '?';
+      return 'sms:' + phone + sep + 'body=' + encodeURIComponent(body);
+    }
+
+    let fullText = '';
+    let shortText = '';
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const addr = document.getElementById('siteAddr').value.trim();
+      const pyeong = document.getElementById('pyeong').value.trim();
+      const rooms = document.getElementById('rooms').value.trim();
+      const note = document.getElementById('detailNote').value.trim();
+      const budgetExact = document.getElementById('budgetExact').value.trim();
+      const targetDate = document.getElementById('targetDate').value.trim();
+      const meetingTime = document.getElementById('meetingTime').value.trim();
+      const name = document.getElementById('clientName').value.trim();
+      const phone = document.getElementById('clientPhone').value.trim();
+
+      if (!name || !phone) {
+        formMsg.className = 'form-msg err';
+        formMsg.textContent = '성함과 연락처를 입력해 주세요.';
+        return;
+      }
+
+      const woodList = multis.wood.size ? Array.from(multis.wood).join(', ') : '미선택';
+      const finishList = multis.finish.size ? Array.from(multis.finish).join(', ') : '미선택';
+      const etcList = multis.etc.size ? Array.from(multis.etc).join(', ') : '미선택';
+      const budgetText = budgetExact ? singles.budget + ' (' + budgetExact + ')' : singles.budget;
+      const procList = [woodList, finishList, etcList].filter(v => v !== '미선택').join(' / ');
+
+      fullText =
+        `[다인우드 사전 미팅 · 견적 요청서]\n` +
+        `• 현장: ${addr || '미입력'} / ${pyeong || '평수 미입력'} (${rooms || '구조 미입력'})\n` +
+        `• 상태: ${singles.vacancy} · ${singles.elevator}\n` +
+        `• 목공/도어: ${woodList}\n` +
+        `• 벽/바닥: ${finishList}\n` +
+        `• 주방/욕실/기타: ${etcList}\n` +
+        (note ? `• 요청사항: ${note}\n` : '') +
+        `• 예산: ${budgetText}\n` +
+        `• 희망일/미팅: ${targetDate || '미정'} / ${meetingTime || '협의'}\n` +
+        `• 고객: ${name} (${phone})`;
+
+      shortText =
+        `[다인우드 견적 요청] ${name} ${phone}\n` +
+        `현장: ${addr || '-'} / ${pyeong || '-'} (${rooms || '-'})\n` +
+        `상태: ${singles.vacancy} · ${singles.elevator}\n` +
+        `공정: ${procList || '미선택'}\n` +
+        `예산: ${budgetText}\n` +
+        `희망: ${targetDate || '미정'} / 미팅 ${meetingTime || '협의'}` +
+        (note ? `\n요청: ${note}` : '');
+
+      try { localStorage.setItem('dainwood_last_brief', fullText); } catch (err) { /* private mode */ }
+
+      formMsg.className = 'form-msg ok';
+      formMsg.textContent = '미팅 전 사전 체크리스트가 정리되었습니다.';
+      doneSummary.textContent = fullText;
+      smsBoss.setAttribute('href', smsHref(BOSS, shortText));
+      smsMgr.setAttribute('href', smsHref(MGR, shortText));
+      copyBtn.textContent = '📋 요청서 복사하기';
+      copyBtn.classList.remove('copied');
+      doneBox.classList.add('show');
+      doneBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+    });
+
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      ta.setSelectionRange(0, ta.value.length);
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (err) { ok = false; }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    copyBtn.addEventListener('click', async () => {
+      if (!fullText) return;
+      let ok = false;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        try {
+          await navigator.clipboard.writeText(fullText);
+          ok = true;
+        } catch (err) { ok = false; }
+      }
+      if (!ok) ok = fallbackCopy(fullText);
+
+      if (ok) {
+        copyBtn.textContent = '✓ 복사 완료 — 문자에 붙여넣기';
+        copyBtn.classList.add('copied');
+      } else {
+        copyBtn.textContent = '아래 요청서를 길게 눌러 복사해 주세요';
+      }
+      setTimeout(() => {
+        copyBtn.textContent = '📋 요청서 복사하기';
+        copyBtn.classList.remove('copied');
+      }, 2600);
+    });
+
+    document.getElementById('resetBtn').addEventListener('click', () => {
+      doneBox.classList.remove('show');
+      formMsg.textContent = '';
+      window.scrollTo({ top: form.offsetTop - 20, behavior: 'smooth' });
+    });
+  </script>
+</body>
+</html>
