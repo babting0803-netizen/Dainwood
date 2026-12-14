@@ -7,3 +7,8 @@
 
 정적 페이지(HTML/CSS/JS)이며 GitHub Pages로 배포됩니다. 작성된 요청서는 서버로 전송되지 않고,
 고객이 화면에서 복사하거나 문자(sms)·전화(tel)로 대표/실장에게 보내는 방식입니다.
+
+## 배포 방식
+
+- GitHub Pages 소스 브랜치: `gh-pages` (루트). 사이트 주소: https://babting0803-netizen.github.io/-/
+- 내용을 고칠 때는 `main`을 수정한 뒤 `gh-pages`에도 반영합니다: `git checkout gh-pages && git merge main && git push origin main gh-pages`
